@@ -55,7 +55,7 @@ interface g0/0/0.20
  encapsulation dot1q 20
  ip address 192.168.20.1 255.255.255.0
 ```
-[full configurations in](Configs)
+
 ## Verification
 Checked with `show ip interface brief`, `show ip route`, `show vlan brief`
 and `show interfaces fa0/5 switchport`.
