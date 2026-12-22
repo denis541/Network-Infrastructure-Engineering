@@ -61,8 +61,7 @@ Full configurations are in [`configs/`](Configs/).
 | Router subinterfaces up                | `show ip interface brief`      |
 | Cross-VLAN connectivity                | Pings from PC-Sales            |
 
-![Spanning tree](screenshots/spanning-tree.png)
-![Ping results](screenshots/ping-verification.png)
+![Ping results](Screenshots/Ping_Verification.png)
 
 ## Troubleshooting
 **Problem:** PCs could not ping their default gateways despite correct IP
