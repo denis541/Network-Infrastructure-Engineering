@@ -13,7 +13,7 @@ LAN 10 reaching LAN 20.
 | Gi0/0     | 192.168.10.1/24 | LAN_10_Switch0 |
 | Gi0/1     | 192.168.20.1/24 | LAN_20_Switch1 |
 ## topology
-
+![Network Topology](Network_Topology.png)
 
 ## What I configured
 - **Deny rule:** drops traffic sourced from 192.168.10.0/24.
