@@ -78,8 +78,7 @@ their gateways and each other.
 configuring any uplink.
 
 ## Security notes
-TODO: state whether unused ports are shut down and whether the native VLAN
-was changed. No ACLs are described, so departments can reach each other.
+All the unused ports were shutdown for security reasons. The native vlan remains ``vlan 1`` for simplicity. No ACLs were configured in this lab.
 
 ## Author
 Denis Onduso | denisonyancha71@gmail.com
