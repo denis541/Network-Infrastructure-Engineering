@@ -1,2 +1,52 @@
-# Coming soon
- 
+# 04 Static Routing Between Two LANs
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
+![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=flat&logo=cisco&logoColor=white)
+![Static Routing](https://img.shields.io/badge/Routing-Static-orange?style=flat)
+
+Two LANs connected through two Cisco 2901 routers using static routes.
+
+## Objective
+Enable hosts on 192.168.10.0/24 and 192.168.20.0/24 to communicate.
+
+## Topology
+![Topology](screenshots/topology.png)
+
+## Addressing
+| Device  | Interface | IP address      | Connects to     |
+|---------|-----------|-----------------|-----------------|
+| Router0 | Gi0/0     | 192.168.10.1/24 | Switch1 Fa0/3   |
+| Router0 | Gi0/1     | 10.0.0.1/30     | Router1 Gi0/0   |
+| Router1 | Gi0/0     | 10.0.0.2/30     | Router0 Gi0/1   |
+| Router1 | Gi0/1     | 192.168.20.1/24 | Switch0 Fa0/1   |
+| PC0     | Fa0       | TODO            | Switch1 Fa0/2   |
+| PC1     | Fa0       | TODO            | Switch1 Fa0/1   |
+| PC2     | Fa0       | TODO            | Switch0 Fa0/2   |
+| PC3     | Fa0       | TODO            | Switch0 Fa0/3   |
+
+## Design decisions
+- **Static routes:** simple and predictable for two routers, with no routing
+  protocol overhead. They do not adapt to topology changes and become harder
+  to maintain as the network grows.
+- **/30 transit link:** provides exactly two usable addresses.
+
+## Key configuration
+```
+! Router0
+ip route 192.168.20.0 255.255.255.0 10.0.0.2
+
+! Router1
+ip route 192.168.10.0 255.255.255.0 10.0.0.1
+```
+
+## Verification
+| Test                        | Result |
+|-----------------------------|--------|
+| `show ip route` on both     | TODO   |
+| Ping PC0 to PC2             | TODO   |
+| Ping PC1 to PC3             | TODO   |
+
+## Security notes and limitations
+- No enable secret, console password or SSH is configured.
+- No ACLs restrict traffic between the LANs.
+- A single inter-router link is a single point of failure.
