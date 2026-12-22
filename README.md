@@ -1,60 +1,37 @@
-# Network Infrastructure Engineering                
-                          
-![Cisco Packet Tracer](https://img.shields.io/badge/Tool-Cisco_Packet_Tracer-1BA0D7?style=flat&logoColor=white)                                                
-![Domain](https://img.shields.io/badge/Domain-Network_Engineering-0078D4?style=flat&logoColor=white)                                          
-![Certification](https://img.shields.io/badge/Aligned-Cisco_CCNA_200--301-E01B1B?style=flat&logoColor=white)                                           
-                  
-**Analyst:** Denis O. Onduso | [GitHub](https://github.com/denis541) | Denis.Onduso@outlook.com      
-  
----
+# Network Infrastructure Engineering
 
-## Overview
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
+![Cisco IOS](https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=flat&logo=cisco&logoColor=white)
+![CCNA](https://img.shields.io/badge/Topics-CCNA%20200--301-orange?style=flat)
 
-This repository covers the full routing and switching stack — subnetting, VLAN segmentation, inter-VLAN routing, Spanning Tree Protocol, static routing, switch port security, and ACL configuration. All labs built and documented in Cisco Packet Tracer with topology diagrams and configuration files included for each exercise.
+**Denis O. Onduso** | [GitHub](https://github.com/denis541) | Denis.Onduso@outlook.com
 
----
+Cisco Packet Tracer labs in network security, switching and routing.
 
-## Labs
+## Featured labs
+| Lab | Focus |
+|-----|-------|
+| [Access Control Lists](01_Access-Control-Lists/) | Standard and extended ACLs, placement |
+| [Device Access Security](04_Device-Access-Security/) | Console and VTY access, passwords |
+| [SSH Configuration](05_SSH-Configuration/) | Secure remote management |
+| [Spanning Tree Protocol](07_Spanning-Tree-Protocol/) | Redundant links, loop prevention |
+| [Router-on-a-Stick](10_Router-on-a-Stick/) | Inter-VLAN routing |
 
-| Folder | Topic | Key Concepts |
-|--------|-------|-------------|
-| 01_SMB-Network-Design | Small-to-medium business network | Hierarchical design, VLSM, device hardening, static routing |
-| 02_VLAN-and-Trunking | VLAN segmentation | VLAN creation, access ports, 802.1Q trunking, native VLAN |
-| 03_Inter-VLAN-Routing | Router-on-a-stick | Subinterfaces, 802.1Q encapsulation, Layer 3 switching |
-| 04_Spanning-Tree-Protocol | Loop prevention | Root bridge election, port roles, RSTP convergence |
-| 05_Static-Routing | Multi-router connectivity | Static routes, default routes, floating static routes |
-| 06_Device-Hardening | Security baseline | Passwords, SSH, banner, port security, encryption |
-| 07_ACLs | Traffic filtering | Standard ACLs, extended ACLs, inbound vs outbound placement |
-| 08_Topology-Analysis | Logical vs physical design | 3-tier hierarchy, media selection, redundancy validation |
+## More labs
+| Lab | Focus |
+|-----|-------|
+| [Switch SVI Inter-VLAN](11_Switch-SVI-InterVLAN/) | Layer 3 switch routing |
+| [Native VLAN Troubleshooting](13_Native-VLAN-Troubleshooting/) | Trunk mismatches |
+| [VTP and VLAN Trunking](14_VTP-VLAN-Trunking/) | VLAN propagation, trunks |
+| [Voice VLAN](15_Voice-VLAN/) | Separating voice and data |
+| [Static Routing](16_Static-Routing/) | Manual routes between LANs |
+| [RIP Dynamic Routing](17_RIP-Dynamic-Routing/) | RIPv2 across serial links |
 
----
+## Planned
+Port security, DHCP snooping and DAI, NTP/Syslog/SNMP, EtherChannel, HSRP,
+DHCP server and relay, OSPF, and NAT/PAT.
 
-## Lab Structure
-
-Each lab contains:
-
-- `.pkt` file — working Packet Tracer topology
-- `topology.png` — network layout diagram
-- `README.md` — configuration documentation and verification output
-
----
-
-## CCNA Exam Alignment
-
-| CCNA 200-301 Domain | Coverage |
-|--------------------|---------|
-| Network Fundamentals | IP addressing, subnetting, Ethernet switching, OSI model |
-| Network Access | VLANs, trunking, STP, port security |
-| IP Connectivity | Static routing, routing table verification |
-| IP Services | DHCP, NAT/PAT basics |
-| Security Fundamentals | ACLs, port security, device hardening, SSH |
-
----
-
-## How to Open Labs
-
-1. Download and install [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer) — free with a Cisco NetAcad account
-2. Clone this repository: `git clone https://github.com/denis541/Network-Infrastructure-Engineering`
-3. Open any `.pkt` file in Packet Tracer
-4. Refer to the topology diagram and README in the same folder for the expected end state
-EOF
+## Opening a lab
+1. Install [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer).
+2. Clone the repo: `git clone https://github.com/denis541/Network-Infrastructure-Engineering.git`
+3. Open the lab's `.pkt` file and follow its README.
