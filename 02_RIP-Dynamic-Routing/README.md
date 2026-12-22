@@ -11,11 +11,8 @@ Enable PC1, PC2 and PC3 to communicate across separate subnets without
 static routes.
 
 ## Topology
-```
-PC1 - SW - R1 ---serial--- R2 ---serial--- R3 - SW - PC3
-                           |
-                           SW - PC2
-```
+![topology](Network_Topology(RIP).png)
+
 R1 is DCE on the R1-R2 link. R2 is DCE on the R2-R3 link.
 
 ## Addressing
