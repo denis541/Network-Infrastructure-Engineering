@@ -41,7 +41,7 @@ ip route 192.168.10.0 255.255.255.0 10.0.0.1
 ```
 
 ## Verification
-![Successful ping](Successful_ping.png)
+![Successful ping](Sucessful_ping.png)
 
 ![interfaces](Show_ip_route.png)
 
