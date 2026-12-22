@@ -41,11 +41,8 @@ ip route 192.168.10.0 255.255.255.0 10.0.0.1
 ```
 
 ## Verification
-| Test                        | Result |
-|-----------------------------|--------|
-| `show ip route` on both     | TODO   |
-| Ping PC0 to PC2             | TODO   |
-| Ping PC1 to PC3             | TODO   |
+![Successful ping](Successful_ping)
+![interfaces](Show_ip_route)
 
 ## Security notes and limitations
 - No enable secret, console password or SSH is configured.
