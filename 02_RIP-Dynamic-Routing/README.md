@@ -49,13 +49,7 @@ router rip
  network 192.168.4.0
 ```
 ## Verification
-| Test                      | Expected result                  | 
-|---------------------------|----------------------------------|
-| `show ip route` on R1     | 192.168.5.0/24 via RIP, [120/2]  |
-| `show ip protocols` on R1 | RIP version 2 running            | 
-| Ping PC1 to PC3           | Replies received                 | 
-
----
+![A successful ping](Screenshots/02_Successful-ping.png)
 
 ## Router Configuration
 
