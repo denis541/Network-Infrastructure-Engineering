@@ -11,7 +11,7 @@ unused ports, limit MAC addresses with port security, add warning banners and
 disable CDP on untrusted interfaces
 
 ## Base topology
-![network topology](Network_topology.png)
+![network topology](Network-topology.png)
 SW2, SW3 and SW4 also have redundant links between them for STP.
 
 ## VLAN design
