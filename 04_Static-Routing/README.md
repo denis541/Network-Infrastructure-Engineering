@@ -7,10 +7,11 @@
 Two LANs connected through two Cisco 2901 routers using static routes.
 
 ## Objective
-Enable hosts on 192.168.10.0/24 and 192.168.20.0/24 to communicate.
+Enable hosts on network 192.168.10.0/24 and network 192.168.20.0/24 to communicate.
+Demonstrate end-to-end reachability between two separate LANs using two Cisco 2901 routers and static routing only. No dynamic routing protocol is used.
 
 ## Topology
-![Topology](screenshots/topology.png)
+![Network topology](Network_Topology.png)
 
 ## Addressing
 | Device  | Interface | IP address      | Connects to     |
@@ -19,10 +20,10 @@ Enable hosts on 192.168.10.0/24 and 192.168.20.0/24 to communicate.
 | Router0 | Gi0/1     | 10.0.0.1/30     | Router1 Gi0/0   |
 | Router1 | Gi0/0     | 10.0.0.2/30     | Router0 Gi0/1   |
 | Router1 | Gi0/1     | 192.168.20.1/24 | Switch0 Fa0/1   |
-| PC0     | Fa0       | TODO            | Switch1 Fa0/2   |
-| PC1     | Fa0       | TODO            | Switch1 Fa0/1   |
-| PC2     | Fa0       | TODO            | Switch0 Fa0/2   |
-| PC3     | Fa0       | TODO            | Switch0 Fa0/3   |
+| PC0     | Fa0       | 192.168.10.3    | Switch1 Fa0/2   |
+| PC1     | Fa0       | 192.168.10.2    | Switch1 Fa0/1   |
+| PC2     | Fa0       | 192.168.20.2    | Switch0 Fa0/2   |
+| PC3     | Fa0       | 192.168.20.3    | Switch0 Fa0/3   |
 
 ## Design decisions
 - **Static routes:** simple and predictable for two routers, with no routing
