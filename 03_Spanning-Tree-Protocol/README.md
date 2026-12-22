@@ -50,7 +50,7 @@ spanning-tree vlan 10,20,30,40 root primary
 interface FastEthernet0/24
  switchport mode trunk
 ```
-Full configurations are in [`configs/`](configs/).
+Full configurations are in [`configs/`](Configs/).
 
 ## Verification
 | Check                                  | Command or evidence            |
