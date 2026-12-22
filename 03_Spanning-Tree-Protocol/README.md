@@ -12,7 +12,7 @@ Separate departments into VLANs, route between them through R1, and keep
 redundant switch links loop-free with STP.
 
 ## Topology
-![Topology](screenshots/topology.png)
+![Topology](Network_Topology.png)
 
 - R1 Gi0/0 connects to SW1 Fa0/24
 - SW1 (core) connects to SW2, SW3 and SW4; PC-Sales connects to SW1
