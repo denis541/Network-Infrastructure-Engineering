@@ -57,7 +57,7 @@ interface g0/0/0.20
 ```
 
 ## Verification
-![successful ping](Screenshots)
+[successful ping](Screenshots)
 
 ## Troubleshooting
 **Symptom:** inter-VLAN pings failed although the router looked correct.
