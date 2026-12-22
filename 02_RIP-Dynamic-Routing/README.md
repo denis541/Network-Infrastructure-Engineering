@@ -49,7 +49,7 @@ router rip
  network 192.168.4.0
 ```
 ## Verification
-![A successful ping](Screenshots/02_Successful-ping.png)
+![successful ping](Screenshots/02_Successful-ping%20.png)
 
 ## Router Configuration
 
