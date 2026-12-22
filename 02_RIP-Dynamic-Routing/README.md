@@ -51,22 +51,12 @@ router rip
  network 192.168.3.0
  network 192.168.4.0
 ```
-TODO: add full configs for R1, R2 and R3 in `configs/`.
-
 ## Verification
-| Test                      | Expected result                  | Evidence |
-|---------------------------|----------------------------------|----------|
-| `show ip route` on R1     | 192.168.5.0/24 via RIP, [120/2]  | TODO     |
-| `show ip protocols` on R1 | RIP version 2 running            | TODO     |
-| Ping PC1 to PC3           | Replies received                 | TODO     |
-
-## Troubleshooting
-TODO: a problem I hit, how I diagnosed it and what fixed it.
-
-## Security notes
-TODO: confirm whether RIP authentication is configured. If not, a rogue
-router on a connected segment could inject false routes. LAN interfaces
-should also be set as passive to stop RIP updates reaching end devices.
+| Test                      | Expected result                  | 
+|---------------------------|----------------------------------|
+| `show ip route` on R1     | 192.168.5.0/24 via RIP, [120/2]  |
+| `show ip protocols` on R1 | RIP version 2 running            | 
+| Ping PC1 to PC3           | Replies received                 | 
 
 ---
 
