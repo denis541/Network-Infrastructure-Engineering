@@ -45,6 +45,39 @@ ip route 192.168.10.0 255.255.255.0 10.0.0.1
 
 ![interfaces](Show_ip_route.png)
 
+```
+! router0 
+enable
+configure terminal
+interface g0/0
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+ exit
+interface g0/1
+ ip address 10.0.0.1 255.255.255.252
+ no shutdown
+ exit
+ip route 192.168.20.0 255.255.255.0 10.0.0.2
+end
+copy running-config startup-config
+```
+```
+! router1
+enable
+configure terminal
+interface g0/0
+ ip address 10.0.0.2 255.255.255.252
+ no shutdown
+ exit
+interface g0/1
+ ip address 192.168.20.1 255.255.255.0
+ no shutdown
+ exit
+ip route 192.168.10.0 255.255.255.0 10.0.0.1
+end
+copy running-config startup-config
+```
+
 ## Security notes and limitations
 - No enable secret, console password or SSH is configured.
 - No ACLs restrict traffic between the LANs.
