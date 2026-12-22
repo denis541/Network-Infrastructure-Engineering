@@ -57,17 +57,7 @@ interface g0/0/0.20
 ```
 
 ## Verification
-Checked with `show ip interface brief`, `show ip route`, `show vlan brief`
-and `show interfaces fa0/5 switchport`.
-
-| Test                      | Result |
-|---------------------------|--------|
-| PC0 to PC1 (same VLAN)    | Pass   |
-| PC2 to PC3 (same VLAN)    | Pass   |
-| PC0 to PC2 (inter-VLAN)   | Pass   |
-| PC1 to PC3 (inter-VLAN)   | Pass   |
-
-TODO: add actual command output or screenshots.
+![successful ping](Screenshots)
 
 ## Troubleshooting
 **Symptom:** inter-VLAN pings failed although the router looked correct.
