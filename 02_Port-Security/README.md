@@ -12,7 +12,7 @@ A segmented network built in Cisco Packet Tracer: three VLANs, routed over a sin
 ![Network topology](images/Network-Topology.png)
  
 **Devices:** Cisco ISR 4321 router, Cisco 2960-24TT switch, 3 PCs
- 
+ More evidence: [router config](images/Router-configuration.png) · [running config](images/Running-configurations.png) · [trunk](images/Trunk-verification.png) · [VLANs](images/Vlan-and-port-assignment.png) · [second ping](images/successful-ping-PC1-to-PC2.png)
 | Switch port | Connects to | Mode | VLAN | Host IP | Gateway |
 |---|---|---|---|---|---|
 | Fa0/1 | PC0 | Access | 10 | 192.168.10.2/24 | 192.168.10.1 |
