@@ -9,7 +9,7 @@ A segmented network built in Cisco Packet Tracer: three VLANs, routed over a sin
 -->
  
 ## Topology
-![Network topology](images/Network-Topology)
+![Network topology](images/Network-Topology.png)
  
 **Devices:** Cisco ISR 4321 router, Cisco 2960-24TT switch, 3 PCs
  
